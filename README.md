@@ -11,7 +11,7 @@
 
 <table>
   <tr>
-    <th align="center">🟢 HackTheBox</th>
+    <th align="center">🟢 <b>HackTheBox </b></th>
     <th align="center">🔴 TryHackMe</th>
   </tr>
   <tr>
