@@ -30,7 +30,7 @@
 
 <br/>
 
-### `[ VERIFIED_CERTIFICATIONS ]`
+### `[ VERIFIED_BADGES ]`
 
 <table>
   <tr>
