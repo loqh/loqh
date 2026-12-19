@@ -4,7 +4,7 @@
 
 ---
 
-### `Rank`
+## `Rank`
 
 <table>
   <tr>
