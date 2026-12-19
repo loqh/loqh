@@ -4,7 +4,7 @@
 
 ---
 
-## `Rank`
+## `[Rank]`
 
 <table>
   <tr>
@@ -27,7 +27,7 @@
 
 <br/>
 
-### `[ VERIFIED_BADGES ]`
+## `[Badges]`
 
 <table>
   <tr>
