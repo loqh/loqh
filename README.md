@@ -2,7 +2,7 @@
 <br/>
  <div align="center> 
    
-   # BlackHole
+# BlackHole
 
    <kbd style="display: inline-block; padding: 0; border: 6px solid #071330; border-radius: 8px; overflow: hidden;">
   <img width="736" height="414" alt="31bb4d3cab4d6c559dbd7c60964a984c" src="https://github.com/user-attachments/assets/552c9675-0c6f-4d7c-8e0a-e128a0c0bca6" style="display: block;" />
