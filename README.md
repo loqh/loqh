@@ -1,11 +1,5 @@
 <div align="center"> <img width="113" height="20" alt="badge-preview-success" src="https://github.com/user-attachments/assets/d5f4e3b8-ebc4-4eb2-a57a-99f1efa8ee65" />
 
-
-<!-- Animated Typing Header -->
-<img src="https://demolab.com" alt="Typing SVG" logo=puzzledev/>
-![PuzzleDev](https://demolab.com)
-
-
 <br/>
 
 ---
