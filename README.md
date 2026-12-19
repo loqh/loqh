@@ -1,7 +1,9 @@
 <div align="center">
 
 <!-- Animated Typing Header -->
-<img src="https://demolab.com" alt="Typing SVG" />
+<img src="https://demolab.com" alt="Typing SVG" logo=puzzledev/>
+![PuzzleDev](https://demolab.com)
+
 
 <br/>
 
