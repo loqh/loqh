@@ -1,8 +1,5 @@
 <div align="center"> <img width="113" height="20" alt="badge-preview-success" src="https://github.com/user-attachments/assets/d5f4e3b8-ebc4-4eb2-a57a-99f1efa8ee65" />
 <br/> 
-<div align="center>    
- 
- # BlackHole
 
  <div align="center> 
    <kbd style="display: inline-block; padding: 0; border: 6px solid #071330; border-radius: 8px; overflow: hidden;">
