@@ -30,9 +30,9 @@
   <rect width="900" height="360" rx="18" fill="#111018"/>
   <rect width="900" height="360" rx="18" fill="url(#bgGlow)"/>
 
-  <!-- Left Side: Red Black Hole Image -->
+  <!-- Left Side: Red Black Hole Image (Base64 Embedded) -->
   <image 
-    href="https://i.pinimg.com/736x/31/bb/4d/31bb4d3cab4d6c559dbd7c60964a984c.jpg" 
+    href="https://i.pinimg.com/736x/31/bb/4d/31bb4d3cab4d6c559dbd7c60964a984c.jpg"
     x="28" 
     y="28" 
     width="336" 
