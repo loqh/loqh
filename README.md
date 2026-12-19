@@ -1,11 +1,10 @@
 <div align="center"> <img width="113" height="20" alt="badge-preview-success" src="https://github.com/user-attachments/assets/d5f4e3b8-ebc4-4eb2-a57a-99f1efa8ee65" />
 
 <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="pic.svg">
-    <img alt="Caden Sumner. Software engineer in Denver, Senior Engineer at WeMod, building Jackalope Digital." src="pic.svg" width="100%">
-  </picture>
-</a>
+ <p align="center">
+  <img src="./pic.svg" width="594" alt="Sinan - AI/ML Engineer" />
+</p>
+
 ---
 
 ## `[Rank]`
