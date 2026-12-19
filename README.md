@@ -2,8 +2,7 @@
 
 <br/>
 
----
-<svg width="900" height="360" viewBox="0 0 900 360" fill="none" xmlns="http://w3.org">
+---<svg width="900" height="360" viewBox="0 0 900 360" fill="none" xmlns="http://w3.org">
   <defs>
     <!-- Subtle radial glow on the left side matching your image -->
     <radialGradient id="bgGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 185) rotate(0) scale(260 150)">
@@ -81,6 +80,9 @@
     <rect x="37" y="267" width="8" height="15" fill="#A99BFF" class="cursor"/>
   </g>
 </svg>
+
+![new](https://github.com/user-attachments/assets/0d1f5d3e-095c-4e0f-ae28-5021883c01eb)
+
 
 ## `[Rank]`
 
