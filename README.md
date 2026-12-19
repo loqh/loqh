@@ -4,12 +4,12 @@
 
 ---
 
-### `[ LIVE_PLATFORMS ]`
+### `Rank`
 
 <table>
   <tr>
-    <th align="center">🟢 <b>HackTheBox </b></th>
-    <th align="center">🔴 TryHackMe</th>
+    <th align="center"> <b>HackTheBox </b></th>
+    <th align="center"> TryHackMe</th>
   </tr>
   <tr>
     <td align="center" width="320">
