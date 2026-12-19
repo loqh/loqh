@@ -4,9 +4,6 @@
 
 ---
 
-![new](https://github.com/user-attachments/assets/0d1f5d3e-095c-4e0f-ae28-5021883c01eb)
-
-
 ## `[Rank]`
 
 <table>
